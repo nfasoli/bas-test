@@ -1,0 +1,23 @@
+<mvc:View controllerName="seidor.com.items.controller.BusinessPartners"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page1" title="{i18n>title}">
+    
+        <headerContent>
+            <Button id="_IDGenButton" text="Items"
+                    icon="sap-icon://table-view"
+                    press=".onGoItems"/>
+        </headerContent>
+
+
+        <List id="_IDGenList1"
+            headerText="BusinessPartners"
+            items="{
+                path: 'SBODEMO_METAL>/BusinessPartners'
+            }" >
+            <StandardListItem id="_IDGenStandardListItem2"
+                title="{SBODEMO_METAL>CardCode}"
+                description="{path: 'SBODEMO_METAL>CardName', targetType: 'any'}"/>
+        </List>    
+    </Page>
+</mvc:View>
